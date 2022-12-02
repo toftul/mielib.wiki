@@ -1,2 +1,2 @@
 =Mie scattering coefficients=
-: [[MieLib wiki]]
+: ''[https://github.com/toftul/mielib/wiki return to the main page]''
